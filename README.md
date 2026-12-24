@@ -63,16 +63,13 @@ My personal engineering portfolio, built with Next.js App Router, React, TypeScr
 - Built project case studies with architecture diagrams, engineering decisions, screenshots, and application walkthroughs.
 - Integrated Vercel Web Analytics and performed framework and dependency security maintenance.
 
-**Upcoming redesign (release preparation)**
+**Design, Accessibility & Performance**
 
 - Developed a reusable project-version history system to preserve earlier releases, media, and engineering decisions.
-
-- Refined typography, navigation, responsive layouts, keyboard interactions, reduced-motion behavior, and accessible color contrast.
+- Refined typography, navigation, and responsive layouts, with improved keyboard accessibility, reduced-motion support, and color contrast.
 - Reworked project showcases, experience timelines, and skills navigation around a shared design system.
 - Improved page-specific SEO metadata, canonical URLs, sitemap coverage, and social-sharing previews.
-- Recorded mobile Lighthouse lab scores of **94-100 Performance** and **100 SEO** across five reviewed pages during redesign testing. These are local build measurements, not production field metrics.
-
-The redesign remains on a review branch while updated project media and final release acceptance are prepared.
+- Achieved mobile Lighthouse lab scores of **94-100 for Performance** and **100 for SEO** across five reviewed pages in local production-build testing.
 
 ---
 
@@ -171,7 +168,7 @@ React Testing Library · React Native Testing Library · Integration and end-to-
 
 - Preparing DIDT's next Alpha release through cross-platform integration, security acceptance, and controlled deployment.
 - Improving native accessibility, adaptive layouts, and web/mobile consistency.
-- Completing the portfolio redesign with updated project demonstrations and historical case studies.
+- Maintaining and evolving my portfolio with project demonstrations, historical case studies, and ongoing accessibility and performance improvements.
 - Continuing to deepen my experience in API architecture, database security, and automated testing.
 
 ---
