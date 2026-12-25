@@ -32,9 +32,9 @@ A cross-platform habit-tracking and personal-growth application designed to make
 ![Backend](https://img.shields.io/badge/Backend-NestJS-0F766E?style=flat-square&logo=nestjs)
 ![Web](https://img.shields.io/badge/Web-Next.js-0F766E?style=flat-square&logo=nextdotjs)
 
-#### Release Status: Alpha | v1.1.0 Mobile Release Candidate
+#### Release Status: Alpha | v1.2.0 Mobile Release Candidate
 
-Following the original Alpha, development has expanded to three independently maintained applications: an iOS/Android mobile client, a web client, and a shared backend. Core functionality is implemented, with final cross-platform acceptance and controlled deployment preparation underway. The original Alpha was distributed for testing; the latest v1.1.0 candidate is still undergoing release validation and is not a confirmed public production release.
+Following the original Alpha, development has expanded to three independently maintained applications: an iOS/Android mobile client, a web client, and a shared backend. Core functionality is implemented, with final cross-platform acceptance and controlled deployment preparation underway. The original Alpha was distributed for testing; the latest v1.2.0 candidate is still undergoing release validation and is not a confirmed public production release.
 
 **Engineering Highlights**
 
